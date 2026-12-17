@@ -1,0 +1,17 @@
+---
+title: "Biogeographic constraints structure ecological interaction outcomes across island ecosystems"
+
+description: |
+  We conducted standardized experiments across 43 island systems worldwide to identify the drivers of attacks on artificial fruit models, where attacks by birds or lizards were considered likely dispersal, whereas attacks by rodents or arthropods were considered to lead to seed predation.
+ 
+date: 2026-12-16
+categories: [Scientific Articles]
+image: sciadv-map.jpg
+draft: false
+---
+
+Ecological interactions regulate key ecosystem processes, yet their large-scale drivers remain poorly understood. Although biogeography explains patterns of species richness, its ability to predict ecological interaction outcomes has rarely been tested. Here, we conducted standardized experiments across 43 island systems worldwide to identify the drivers of attacks on artificial fruit models, where attacks by birds or lizards were considered likely dispersal, whereas attacks by rodents or arthropods were considered to lead to seed predation. From 20,325 artificial fruits, we recorded 8847 interaction events (43.5% of fruits attacked), dominated by birds (13.2%), followed by rodents (9.5%), arthropods (7.0%), and lizards (2.7%). Interaction outcomes were strongly structured by biogeographic context. Total attack probability in the Neotropics was ∼50% higher than in the Nearctic. Bird-associated attacks peaked in Indomalayan and Oceanic islands, exceeding Neotropical values by 20 to 24%, whereas lizard-associated attacks were largely restricted to the Neotropics, indicating pronounced turnover among consumer groups. Environmental gradients had weaker effects: total attack probability increased by up to ∼16% across latitudinal gradients and ∼9% with island isolation, whereas elevation reduced putative dispersal–associated attacks by ∼6% and bird-associated attacks by up to 26%. These results show strong geographic structure in animal-fruit interactions, indicating that environmental effects are consistently weaker than those of biogeographic context in shaping these interactions. Our standardized assay provides a global baseline for testing how biogeographic context and environmental gradients shape ecological interactions across islands and provides insights on potential the effects of defaunation, biological invasions, and environmental change. 
+
+GALETTI, M. et al (2026). *SCIENCE ADVANCES*
+
+DOI: [10.1126/sciadv.aej1957](https://doi.org/10.1126/sciadv.aej1957)
