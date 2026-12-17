@@ -6,7 +6,7 @@ description: |
  
 date: 2026-12-16
 categories: [Scientific Articles]
-image: sciadv-map.jpg
+image: sciadv-map2.jpeg
 draft: false
 ---
 
